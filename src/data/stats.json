@@ -1,10 +1,10 @@
 {
   "actual-mcp-server": {
-    "npmDownloads": 11491,
-    "version": "0.40.1",
-    "dockerPulls": 133978,
-    "releasedAt": "2026-11-26T11:57:10Z",
-    "syncedAt": "2026-11-28T06:15:26.386Z",
+    "npmDownloads": 11959,
+    "version": "0.41.0",
+    "dockerPulls": 135101,
+    "releasedAt": "2026-11-28T14:33:21Z",
+    "syncedAt": "2026-11-29T06:15:44.767Z",
     "stars": 84,
     "forks": 33
   },
@@ -13,80 +13,80 @@
     "forks": 2,
     "version": "1.25.1",
     "releasedAt": "2026-11-04T13:13:43Z",
-    "syncedAt": "2026-11-28T06:15:26.991Z",
-    "dockerPulls": 47960
+    "syncedAt": "2026-11-29T06:15:45.378Z",
+    "dockerPulls": 48078
   },
   "agentgate": {
     "stars": 0,
     "forks": 0,
     "version": "1.4.7",
     "releasedAt": "2026-06-16T20:25:28Z",
-    "syncedAt": "2026-11-28T06:15:27.529Z",
-    "dockerPulls": 18297
+    "syncedAt": "2026-11-29T06:15:45.934Z",
+    "dockerPulls": 18318
   },
   "contentgen-ai": {
     "stars": 0,
     "forks": 0,
-    "syncedAt": "2026-11-28T06:15:28.095Z"
+    "syncedAt": "2026-11-29T06:15:46.458Z"
   },
   "forge-kit": {
     "stars": 0,
     "forks": 0,
-    "syncedAt": "2026-11-28T06:15:28.598Z",
+    "syncedAt": "2026-11-29T06:15:46.942Z",
     "version": "0.11.0",
     "releasedAt": "2026-11-13T20:09:03Z"
   },
   "galena-es": {
     "stars": 1,
     "forks": 0,
-    "syncedAt": "2026-11-28T06:15:29.141Z"
+    "syncedAt": "2026-11-29T06:15:47.505Z"
   },
   "homeassistant-bypass-wiring-fan": {
     "stars": 1,
     "forks": 0,
-    "syncedAt": "2026-11-28T06:15:29.674Z"
+    "syncedAt": "2026-11-29T06:15:47.950Z"
   },
   "lego-city-undercover-linux": {
     "stars": 1,
     "forks": 0,
-    "syncedAt": "2026-11-28T06:15:30.165Z"
+    "syncedAt": "2026-11-29T06:15:48.510Z"
   },
   "ondahertz-es": {
     "stars": 0,
     "forks": 0,
-    "syncedAt": "2026-11-28T06:15:30.675Z"
+    "syncedAt": "2026-11-29T06:15:49.065Z"
   },
   "pic2vid": {
     "stars": 0,
     "forks": 0,
-    "syncedAt": "2026-11-28T06:15:31.187Z"
+    "syncedAt": "2026-11-29T06:15:49.567Z"
   },
   "qr-with-icon": {
     "stars": 0,
     "forks": 0,
-    "syncedAt": "2026-11-28T06:15:31.749Z"
+    "syncedAt": "2026-11-29T06:15:50.093Z"
   },
   "safeharbor-media-stack": {
     "stars": 0,
     "forks": 0,
-    "syncedAt": "2026-11-28T06:15:32.246Z"
+    "syncedAt": "2026-11-29T06:15:50.568Z"
   },
   "vibe-coding-prompts": {
     "stars": 13,
     "forks": 5,
-    "syncedAt": "2026-11-28T06:15:32.745Z"
+    "syncedAt": "2026-11-29T06:15:51.092Z"
   },
   "vpnsentinel": {
     "stars": 0,
     "forks": 2,
     "version": "1.1.20",
     "releasedAt": "2026-11-18T10:23:46Z",
-    "syncedAt": "2026-11-28T06:15:33.379Z",
-    "dockerPulls": 15117
+    "syncedAt": "2026-11-29T06:15:51.651Z",
+    "dockerPulls": 15123
   },
   "wander-and-tales": {
     "stars": 0,
     "forks": 1,
-    "syncedAt": "2026-11-28T06:15:33.881Z"
+    "syncedAt": "2026-11-29T06:15:52.145Z"
   }
 }
